@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../style/list_product.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <title>Каталог товарів</title>
+</head>
+<body>
+    
+    <header class="header">
+        <img src="../logo.png" alt="Logo" class="logo">
+        <button id="button_header" onclick="window.location.href='../index.html'"> 
+            <img src="../icon/black_icon/home_black.png" alt="" >
+            Головна    
+        </button>
+        <button id="active"> 
+            <img src="../icon/white_icon/categori_white.png" alt="" >
+            Категорії  
+        </button>
+        <a href="info.html">
+
+            <button id="button_header"> 
+                <img src="../icon/black_icon/info_black.png" alt="" >
+                Про нас    
+            </button>
+        </a>
+        <div id="search">
+           <img src="../icon/black_icon/search_black.png" alt="" >
+           <input type="text" placeholder="Пошук">
+        </div>
+        <button border="none" id="button_header">
+            <img src="../icon/black_icon/wishlist_black.png" alt="" width="20px" height="20px">
+        </button>
+        <button border="none" id="button_header">
+            <img src="../icon/black_icon/cart_black.png" alt="" width="20px" height="20px" >
+        </button>
+    </header>
+
+    <div class="catalog_main">
+        <div class="filter">
+            <div class="categori">
+                <h3>Категорії</h3>
+                <a href="javascript:void(0)" class="category-btn active" data-page="categori/badroom/badroom_catalog.html">
+                    <div class="div_button">
+                        <img src="../icon/purpule_icon/badroom.png">
+                        <p>Спальні</p>
+                        <div class="div_count">
+                            <p>2</p>
+                        </div>
+                    </div>
+                </a>
+                <a href="javascript:void(0)" class="category-btn" data-page="categori/kitchen/kitchen_catalog.html">
+                    <div class="div_button">
+                        <img src="../icon/purpule_icon/kitchen.png">
+                        <p>Кухні</p>
+                        <div class="div_count">
+                            <p>4</p>
+                        </div>
+                    </div>
+                </a>
+                <a href="javascript:void(0)" class="category-btn" data-page="categori/office/office_catalog.html">
+                    <div class="div_button">
+                        <img src="../icon/purpule_icon/office.png">
+                        <p>Офіси</p>
+                        <div class="div_count">
+                            <p>4</p>
+                        </div>
+                    </div>
+                </a>
+                <a href="javascript:void(0)" class="category-btn" data-page="categori/living/living_catalog.html">
+                    <div class="div_button">
+                        <img src="../icon/purpule_icon/living.png">
+                        <p>Вітальні</p>
+                        <div class="div_count">
+                            <p>4</p>
+                        </div>
+                    </div>
+                </a>
+                <a href="javascript:void(0)" class="category-btn" data-page="categori/warderobe/wardrobe_catalog.html">
+                    <div class="div_button">
+                        <img src="../icon/purpule_icon/garderob.png">
+                        <p>Шафи</p>
+                        <div class="div_count">
+                            <p>4</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="material">
+                <h3>Матеріал</h3>
+                <div>
+                    <input type="checkbox" id="mat_wood" value="wood"><label for="mat_wood">Дерево</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="mat_chipboard" value="chipboard"><label for="mat_chipboard">ДСП</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="mat_metal" value="metal"><label for="mat_metal">Метал</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="mat_fabric" value="fabric"><label for="mat_fabric">Тканина</label></div>
+            </div>
+            
+        </div>
+        <div class="catalog_cards_main">
+            <div class="catalog_top">
+                <h2>Знайдено:24</h2>
+                <div class="sort">
+                    <label >Сортувати за</label>
+                    <select id="sort_select">
+                        <option value="popular">Популярність</option>
+                        <option value="cheap">Від дешевих до дорогих</option>
+                        <option value="expensive">Від дорогих до дешевих</option>
+                    </select>
+                </div>
+            </div>
+            <div>
+                <iframe id="catalog_frame" src="categori/badroom/badroom_catalog.html" width="100%" height="700px"></iframe>
+            </div>
+        </div>
+    </div>
+    <script src="list_product_script.js"></script>
+    <script src="material_filter.js"></script>
+    <script src="catalog_sort.js"></script>
+</body>
+</html>

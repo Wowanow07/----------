@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style/menu_wrapper.css">
+    <title>Меблі</title>
+</head>
+<body>
+    <header class="header">
+        <img src="logo.png" alt="Logo" class="logo">
+        <button id="active"> 
+            <img src="icon/white_icon/home_white.png" alt="" >
+            Головна    
+        </button>
+        <button id="button_header" onclick="window.location.href='page/categoria.html'"> 
+            <img src="icon/black_icon/categoria_black.png" alt="" width="40" height="" >
+            Категорії  
+        </button>
+        <a href="page/info.html"> 
+            <button id="button_header"> 
+                <img src="icon/black_icon/info_black.png" alt="" >
+                Про нас    
+            </button>
+        </a>
+        <div id="search">
+           <img src="icon/black_icon/search_black.png" alt="" >
+           <input type="text" placeholder="Пошук">
+        </div>
+        <button border="none" id="button_header">
+            <img src="icon/black_icon/wishlist_black.png" alt="" width="20px" height="20px">
+        </button>
+        <button border="none" id="button_header">
+            <img src="icon/black_icon/cart_black.png" alt="" width="20px" height="20px" >
+        </button>
+    </header>
+
+    <div id="banner">
+         <div class="banner_text">
+            <h1>Створи затишок у кожній деталі</h1>
+            <p>Сучасні меблі для вашого дому та офісу з комфортом та стилем</p>
+            <button id="button_banner" onclick="window.location.href='page/categoria.html'">
+                Перейти до каталогу
+                <img src="icon/white_icon/arrow_white.png" alt="" width="20px" height="20px">
+            </button>
+         </div>
+        <img src="img/banner.png" alt="" width="702" height="283px">
+    </div>
+
+    <div class="categoria_header">
+        <h2>Категорії меблів</h2>
+        <a href="page/categoria.html">Переглянути всі</a>
+    </div>
+
+    <div class="categoria_cards">
+        <a href="page/list_product.html">
+
+            <div class="categoria_card_background">
+                <img src="img/badroom.jpg" alt="">
+                <div class="categoria_card_bottom">
+                    <img src="icon/purpule_icon/badroom.png" alt="" >
+                    <h3>Меблі для спальні</h3>
+                    <img id="arrow" src="icon/black_icon/arrow_right_black.png"  alt="" >
+                </div>
+            </div>
+        </a>
+        <a href="page/list_product.html">
+
+            <div class="categoria_card_background">
+                <img src="img/kitchen.jpg" alt="">
+                <div class="categoria_card_bottom">
+                    <img id="small_icon_categori"  src="icon/purpule_icon/kitchen.png" alt="" >
+                    <h3>Меблі для кухні</h3>
+                    <img id="arrow" src="icon/black_icon/arrow_right_black.png"  alt="" >
+                </div>
+            </div>
+        </a>
+        <a href="page/list_product.html">
+
+            <div class="categoria_card_background">
+                <img src="img/office.jpg" alt="">
+                <div class="categoria_card_bottom">
+                    <img id="small_icon_categori"  src="icon/purpule_icon/office.png" alt="" >
+                    <h3>Меблі для офісу</h3>
+                    <img id="arrow" src="icon/black_icon/arrow_right_black.png"  alt="" >
+                </div>
+            </div>
+        </a>
+        <a href="page/list_product.html">
+
+            <div class="categoria_card_background">
+                <img src="img/livving.jpg" alt="">
+                <div class="categoria_card_bottom">
+                    <img src="icon/purpule_icon/living.png" alt="" >
+                    <h3>Меблі для вітальні</h3>
+                    <img id="arrow" src="icon/black_icon/arrow_right_black.png"  alt="" >
+                </div>
+            </div>
+        </a>
+        <a href="page/list_product.html">
+
+            <div class="categoria_card_background">
+                <img src="img/garderob.webp" alt="">
+                <div class="categoria_card_bottom">
+                    <img id="small_icon_categori" src="icon/purpule_icon/garderob.png" alt="" >
+                    <h3>Шафи та комоди</h3>
+                    <img id="arrow" src="icon/black_icon/arrow_right_black.png"  alt="" >
+                </div>
+            </div>
+        </a>
+    </div>
+
+    <div class="categoria_header">
+        <h2>Популярні комплекти</h2>
+        <a href="page/list_product.html">Переглянути всі</a>
+    </div>
+
+    <div class="populariton">
+        <a class="product_link" href="page/categori/badroom/dream/dream.html">
+            <div class="population_backroung" onclick="window.location.href='page\categori\badroom\dream\dream.html'">
+                <img src="img/badroom/Dream/1.png" alt="">
+                <div class="population_bottom_panel">
+                    <h3 style=" font-size: 18px; font-family: Inter, sans-serif; font-weight: semi-bold;">Спальний комплект "Dream"</h3>
+                    <h3 style="color: #6C3FD1; font-size: 20px; font-family: Inter, sans-serif; font-weight: semi-bold;">24 999 грн</h3>
+                </div>
+            </div>
+        </a>
+        <a href="page/categori/office/duo/duo.html">
+            <div class="population_backroung">
+                <img src="img/office/Duo/1.jpeg" alt="">
+                <div class="population_bottom_panel">
+                    <h3 style=" font-size: 18px; 
+                            font-family: Inter, sans-serif; 
+                            font-weight: semi-bold;">
+                            Офісний копмлект Duo
+                    </h3>
+                    <h3 style=" color: #6C3FD1; 
+                            font-size: 20px; 
+                            font-family: Inter, sans-serif; 
+                            font-weight: semi-bold;">
+                            19 999 грн
+                    </h3>
+                </div>
+            </div>
+        </a>
+        <a href="page/categori/warderobe/diamond/diamond.html">
+
+            <div class="population_backroung">
+                <img src="img/warderobe/Diamond/1.jpeg" alt="">
+                <div class="population_bottom_panel">
+                    <h3 style=" font-size: 18px; 
+                            font-family: Inter, sans-serif; 
+                            font-weight: semi-bold;">
+                            Кутова-Шафа Diamant
+                    </h3>
+                    <h3 style=" color: #6C3FD1; 
+                            font-size: 20px; 
+                            font-family: Inter, sans-serif; 
+                            font-weight: semi-bold;">
+                            24 999 грн
+                    </h3>
+                </div>
+            </div>
+        </a>
+        <a href="page/categori/kitchen/milk/milk.html">
+            <div class="population_backroung">
+                <img src="img/kitchen/Milk/1.jpeg" alt="">
+                <div class="population_bottom_panel">
+                    <h3 style=" font-size: 18px; 
+                            font-family: Inter, sans-serif; 
+                            font-weight: semi-bold;">
+                            Кухонна гарнітура Milk
+                        </h3>
+                        <h3 style=" color: #6C3FD1; 
+                            font-size: 20px; 
+                            font-family: Inter, sans-serif; 
+                            font-weight: semi-bold;">
+                            28 799 грн
+                        </h3>
+                    </div>
+                </div>
+            </div>
+        </a>
+
+</body>
+</html>

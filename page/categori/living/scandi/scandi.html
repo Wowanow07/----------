@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../../style.css">
+    <link rel="stylesheet" href="../../../../style/product_style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <title>Вітальня "Scandi"</title>
+</head>
+<body>
+    <script src="../../script.js"></script>
+    <header class="header">
+        <img src="../../../../../../../logo.png" alt="Logo" class="logo">
+        <button id="button_header"> 
+            <img src="../../../../icon/black_icon/home_black.png" alt="" >
+            Головна    
+        </button>
+        <button id="button_header"> 
+            <img src="../../../../icon/black_icon/categoria_black.png" alt="" >
+            Категорії  
+        </button>
+        <button id="button_header"> 
+            <img src="../../../../icon/black_icon/info_black.png" alt="" >
+            Про нас    
+        </button>
+        <div id="search">
+           <img src="../../../../icon/black_icon/search_black.png" alt="" >
+           <input type="text" placeholder="Пошук">
+        </div>
+        <button border="none" id="button_header">
+            <img src="../../../../icon/black_icon/wishlist_black.png" alt="" width="20px" height="20px">
+        </button>
+        <button border="none" id="button_header">
+            <img src="../../../../icon/black_icon/cart_black.png" alt="" width="20px" height="20px" >
+        </button>
+    </header>
+
+    <div class="main_info">
+        <div class="img_div">
+            <img class="main_img" id="main_img"
+                src="../../../../img/livving/Scandi/1.jpeg">
+
+            <div class="mini_img">
+                <img src="../../../../img/livving/Scandi/2.jpeg">
+                <img src="../../../../img/livving/Scandi/3.jpeg">
+                <img src="../../../../img/livving/Scandi/4.jpeg">
+            </div>
+        </div>
+        <div class="info_and_button">
+            <div>
+                <h2>Вітальня "Scandi"</h2>
+                <h2 style="
+                        font-size: 30px;
+                        color: #6C3FD1;">42 499 грн
+                </h2>
+                <hr style="
+                        height: 2px;
+                        border: none;
+                        background-color: #EAE2FF;">
+                <p style="
+                        font-weight: bold;
+                        font-size: 20px;
+                        color: #17172D;">Коплектація:
+                </p>
+                <ul style="
+                        font-family: 'Inter', sans-serif;
+                        font-size: 20px;
+                        line-height: 1.4;">
+                    <li>Диван</д>
+                    <li>Журнальний столик</li>
+                    <li>Стелаж - 2шт</li>
+                </ul>
+                <div class="flex_button">
+                    <div class="count">
+                        <p >Кількість</p>
+                        <div class="count_border">
+                            <button id="pluss_count" type="button">+</button>
+                            <p id="count_value">1</p>
+                            <button id="minus_count" type="button">-</button>
+                        </div>
+                    </div>
+                    <div class="button_add_wish">
+                        <button class="add_button">
+                            <img src="../../../../icon/white_icon/cart_white.png"
+                                style="width: 35px; height: 35px;">Додати до кошика
+                        </button>
+                        <button class="wish_button">
+                            <img src="../../../../icon/purpule_icon/wishlist.png"
+                                style="width: 35px; height: 35px;">В обране
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="info">
+        <div class="buttons">
+            <button class="tab-button active" data-tab="description">
+                <img src="../../../../icon/black_icon/info2_black.png">
+                Опис товару
+            </button>
+
+            <button class="tab-button" data-tab="characteristics">
+             <img src="../../../../icon/black_icon/settings_black.png">
+                Характеристики
+            </button>
+
+            <button class="tab-button" data-tab="equipment">
+                <img src="../../../../icon/black_icon/box_black.png">
+                Комплектація
+            </button>
+        </div>
+
+        <div class="tab-content active" id="description">
+            <h2>Опис товару</h2>
+            <p>
+                Scandi — затишна вітальня з натуральним деревом і м’яким диваном.
+            </p>
+        </div>
+
+        <div class="tab-content" id="characteristics">
+            <h2>Характеристики</h2>
+            <p>Матеріал: Тканина, дерево</p>
+            <p>Колір: Зелений / дуб</p>
+            <p>Стиль: Скандинавський</p>
+        </div>
+
+        <div class="tab-content" id="equipment">
+            <h2>Комплектація</h2>
+            <p>Диван — 1 шт.</p>
+            <p>Журнальний столик — 1 шт.</p>
+            <p>Стелаж — 2 шт.</p>
+        </div>
+    </div>
+    <h2 style="padding-left: 60px;">Схожі товари</h2>
+    <div class="recomendation">
+        <div>
+            <img src="../../../../img/livving/Modern/1.jpeg">
+            <div class="product_info_rec">
+                <h3>Вітальня "Modern"</h3>
+                <h2>18 999 грн</h2>
+
+                <button class="add_button_rec">
+                    <img class="img_rec" src="../../../../icon/purpule_icon/cart.png">
+                    В кошик
+                </button>
+            </div>
+        </div>
+        <div>
+            <img src="../../../../img/livving/Grand/1.jpeg">
+            <div class="product_info_rec">
+                <h3>Вітальня "Grand"</h3>
+                <h2>42 499 грн</h2>
+
+                <button class="add_button_rec">
+                    <img class="img_rec" src="../../../../icon/purpule_icon/cart.png">
+                    В кошик
+                </button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
